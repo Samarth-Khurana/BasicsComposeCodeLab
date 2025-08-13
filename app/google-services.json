@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "718933924969",
+    "project_id": "psych-56869",
+    "storage_bucket": "psych-56869.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:718933924969:android:cf94f304ded8520609d6f8",
+        "android_client_info": {
+          "package_name": "com.example.basicscomposecodelab"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCqAcKRJNOgWPFNjis4R0T0GOVhcCzFN4c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
